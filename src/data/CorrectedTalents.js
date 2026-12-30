@@ -1,17 +1,5 @@
 export const correctedTalentsData = [
     {
-        careerId: 2,
-        tier: 2,
-        talent: 2,
-        description: 'Critical hits cause enemies to take 20% increased damage for 15 seconds. Does not stack with similar effects.'
-    },
-    {
-        careerId: 2,
-        tier: 4,
-        talent: 2,
-        description: 'After scoring a ranged headshot Markus gains 25% increased critical hit chance until his next critical hit.'
-    },
-    {
         careerId: 16,
         tier: 4,
         talent: 3,
@@ -78,18 +66,6 @@ export const correctedTalentsData = [
         description: `Blocking an attack or pushing an enemy grants the next two strikes 30% attack speed and 10% power. The buff lasts indefinitely, but does not stack. The buff is applied to any melee or ranged attack that hits an enemy. However, the buff is only consumed when hitting an enemy with a melee attack, or hitting a Skaven Special with a ranged attack.`
     },
     {
-        careerId: 8,
-        tier: 4,
-        talent: 2,
-        description: `Dodging while blocking increases dodge range by 20%. Dodging while not blocking increases Kerillian's power by 10% for 2 seconds.`
-    },
-    {
-        careerId: 9,
-        tier: 4,
-        talent: 3,
-        description: `Backstabs return 1 bolt or arrow. 2 second cooldown.`
-    },
-    {
         careerId: 10,
         tier: 6,
         talent: 2,
@@ -106,24 +82,6 @@ export const correctedTalentsData = [
         tier: 2,
         talent: 2,
         description: `When his ranged weapon is empty, Victor gains 15% Melee Power and 15% Attack Speed for 10 seconds.`
-    },
-    {
-        careerId: 11,
-        tier: 5,
-        talent: 2,
-        description: `Killing an elite while out of ammunition restores 20% of max ammo. Melee kills reload 1 ammo into Victor's ranged weapon.`
-    },
-    {
-        careerId: 11,
-        tier: 6,
-        talent: 2,
-        description: `Modifies Victor's sidearm to fire two powerful bullets in a straight line. Scoring a headshot with this attack reduces the cooldown of Locked and Loaded by 60%. Even though two bullets are shot, this cooldown reduction can only apply once.`
-    },
-    {
-        careerId: 11,
-        tier: 6,
-        talent: 3,
-        description: `Modifies Victor's sidearm to fire two blasts of shield-penetrating pellets in a devastating cone. Each kill with the blast increases the amount of pellets in the next blast, to a max of 20. This buff resets every time you use your ult, unless every pellet misses an enemy. Victor also gains 25% cooldown reduction.`
     },
     {
         careerId: 10,
@@ -151,21 +109,9 @@ export const correctedTalentsData = [
     },
     {
         careerId: 15,
-        tier: 2,
-        talent: 1,
-        description: `Increases attack speed by 15% while at or above 50% Overcharge`
-    },
-    {
-        careerId: 15,
         tier: 4,
         talent: 1,
         description: `Block cost is reduced by 50.0% when Overcharged and blocking attacks vent Overcharge. Applied after other block cost reductions.`
-    },
-    {
-        careerId: 15,
-        tier: 5,
-        talent: 2,
-        description: `When Sienna overcharges she starts, 4 times per second, exchanging 1/20 of her health for 10% ability cooldown.`
     },
     {
         careerId: 1,
@@ -256,6 +202,12 @@ export const correctedTalentsData = [
         tier: 3,
         talent: 3,
         description: 'Increases total Power Level by 7.5%. This is calculated before other buffs are applied.'
+    },
+    {
+        careerId: 15,
+        tier: 4,
+        talent: 3,
+        description: 'For 15 seconds after manually venting Overcharge, take 5% reduced damage and generate 16.6% less Overcharge from Blood Magic. Stacks 3 times and stacks last for 3 seconds.'
     },
     {
         careerId: 16,

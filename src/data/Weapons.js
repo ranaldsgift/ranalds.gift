@@ -1134,7 +1134,7 @@ export const weaponsData = {
 			"propertyCategory": "melee", 
 		},
 		"es_2h_hammer": {
-			"name": "Two-Handed Hammer", 
+			"name": "Great Hammer", 
 			"flavorText": "More suitable perhaps for siting fence posts than defending the Empire, this warhammer can still serve as a training tool for those new to the warrior’s art.", 
 			"description": "weapon_keyword_wide_sweeps, weapon_keyword_crowd_control, weapon_keyword_armour_piercing", 
 			"tooltipLocalized": "Wide Sweeps, Crowd Control, Armour Piercing", 
@@ -1332,7 +1332,7 @@ export const weaponsData = {
 			"propertyCategory": "melee", 
 		},
 		"we_2h_sword": {
-			"name": "Two-Handed Sword", 
+			"name": "Greatsword", 
 			"flavorText": "A greatsword whose forging far outreaches the skills of mankind, but falls some way short of asrai perfection.", 
 			"description": "weapon_keyword_fast_attacks, weapon_keyword_wide_sweeps, weapon_keyword_versatile", 
 			"tooltipLocalized": "Fast Attacks, Wide Sweeps, Versatile", 
@@ -1369,7 +1369,7 @@ export const weaponsData = {
 			"propertyCategory": "melee"
 		},
 		"wh_2h_hammer": {
-			"name": "Holy Great Hammer", 
+			"name": "Reckoner Great Hammer", 
 			"flavorText": "", 
 			"description": "weapon_keyword_wide_sweeps, weapon_crowd_control, weapon_keyword_armour_piercing", 
 			"tooltipLocalized": "Wide Sweeps, Crowd Control, Armour Piercing", 
